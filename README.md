@@ -34,7 +34,7 @@ Product Engineer · Node.js / TypeScript · CTO / PO 경험
 
 | 프로젝트 | Summary | 구현·탐구 내용 | 최근 반영 |
 | --- | --- | --- | --- |
-| [bbangto-ui](https://github.com/centurio1987/bbangto-ui) | 화면과 시각화를 일관된 규칙으로 조립하는 React 디자인 시스템 | 디자인 토큰, 컴포넌트·블록·패턴, 스타일 가이드 카탈로그, headless 시각화와 Storybook 검증 환경 | 2026-08-25 |
+| [bbangto-ui](https://github.com/OHIH-TRIO/bbangto-ui) | 화면과 시각화를 일관된 규칙으로 조립하는 React 디자인 시스템 | 디자인 토큰, 컴포넌트·블록·패턴, 스타일 가이드 카탈로그, headless 시각화와 Storybook 검증 환경 | 2026-08-25 |
 | [my-claude-plugins](https://github.com/centurio1987/my-claude-plugins) | 반복 작업을 재사용 가능한 플러그인으로 묶는 개인 마켓플레이스 | 집필 규칙을 공유하는 authoring-kit과 문체 검사 도구, 웹 리서치·위키 관리·애니메이션·프로젝트 초기화 플러그인 | 2026-10-01 |
 | [tech-news-wiki](https://github.com/centurio1987/tech-news-wiki) | 기술 뉴스를 수집·검토해 누적형 지식으로 만드는 파이프라인 | Python 기반 수집·중복 제거·클러스터링, 신뢰도 검토, 위키 생성과 지식그래프 점검 | 2026-07-02 |
 | tr-docs (비공개) | PDF와 공식 문서를 한국어 EPUB으로 만드는 번역 도구 | 청크별 진행 상태 저장과 중단 후 재개, OCR 대체 처리, 병렬 번역과 EPUB 생성 | 2026-06-02 |
